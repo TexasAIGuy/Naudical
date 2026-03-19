@@ -1,0 +1,70 @@
+/* ============================================================
+   FOOTER.CSS — site footer
+   ============================================================ */
+
+.site-footer {
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  padding: 1.75rem var(--pad-x);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  font-family: var(--font-m);
+  font-size: 0.7rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  line-height: 1.6;
+}
+.footer-brand strong { color: var(--orange); }
+
+.footer-links {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.footer-links a {
+  font-family: var(--font-m);
+  font-size: 0.66rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s;
+  cursor: none;
+}
+.footer-links a:hover { color: var(--orange); }
+
+.footer-social {
+  display: flex;
+  gap: 1rem;
+}
+.footer-social a {
+  font-family: var(--font-m);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  padding: 0.35rem 0.75rem;
+  border-radius: 2px;
+  transition: color 0.2s, border-color 0.2s;
+  cursor: none;
+}
+.footer-social a:hover { color: var(--orange); border-color: rgba(255,107,53,0.4); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .site-footer {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.75rem var(--pad-x);
+    gap: 1rem;
+  }
+  .footer-links { justify-content: center; }
+  .footer-social { justify-content: center; }
+}

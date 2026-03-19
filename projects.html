@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Raymond Tucker</title>
+  <meta name="description" content="Featured IT projects by Raymond Tucker — cloud migrations, ML models, data pipelines, and M&A integrations." />
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/pages/projects.css" />
+</head>
+<body>
+
+  <div id="progress-bar"></div>
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ── NAV ── -->
+  <header id="topNav">
+    <div class="nav-shell">
+      <a href="index.html" class="nav-brand">RT <span class="brand-sub">NAUDICAL</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="nav-status"><span class="status-dot"></span> Available</div>
+        <a href="contact.html" class="nav-cta">Let's Connect</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ── PAGE HERO ── -->
+  <div style="position:relative; overflow:hidden; border-bottom:1px solid var(--border);">
+    <div class="grid-bg" style="opacity:0.6;"></div>
+    <div class="page-hero">
+      <span class="page-hero-eyebrow">// Selected Work</span>
+      <h1 class="page-hero-title">FEATURED<br><span class="outline">PROJECTS</span></h1>
+      <p class="page-hero-desc">End-to-end engagements across cloud architecture, machine learning, analytics, cybersecurity, and M&amp;A integration.</p>
+    </div>
+  </div>
+
+  <!-- ── PROJECTS ── -->
+  <section class="section">
+    <div class="section-wrap">
+
+      <!-- Filter bar -->
+      <div class="filter-bar reveal">
+        <span class="filter-label">Filter:</span>
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cloud">Cloud</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning</button>
+        <button class="filter-btn" data-filter="data">Data &amp; Analytics</button>
+        <button class="filter-btn" data-filter="security">Security</button>
+        <button class="filter-btn" data-filter="ma">M&amp;A</button>
+        <button class="filter-btn" data-filter="pa">Power Platform</button>
+      </div>
+
+      <p class="results-count reveal" id="results-count">Showing <span>6</span> projects</p>
+
+      <div class="projects-grid">
+
+        <!-- FEATURED -->
+        <div class="proj-card featured reveal" data-category="cloud">    
+          <div>
+            <div class="proj-num">// Cloud Adaption</div>
+            <h3 class="proj-title">Enterprise M365 Migrations</h3>
+            <div class="proj-meta">
+              <div class="proj-meta-item"><span class="proj-meta-key">Duration</span><span class="proj-meta-val">9 months</span></div>
+              <div class="proj-meta-item"><span class="proj-meta-key">Scale</span><span class="proj-meta-val">1,875 seats</span></div>
+
+            </div>
+            <p class="proj-desc">Full-lifecycle migration of 1,875 seats from on-prem Exchange and legacy file shares to Microsoft 365 SharePoint, Onedrive and Teams. Implemented Conditional Access policies, Defender for Endpoint, MFA enforcement, and Intune device management.User Adoption metrics and dashboards were created to track adoption and user satisfaction.</p>
+            <div class="proj-tags">
+              <span class="proj-tag">Azure AD</span>
+              <span class="proj-tag">Microsoft 365</span>
+              <span class="proj-tag">Defender XDR</span>
+              <span class="proj-tag">Intune</span>
+              <span class="proj-tag">Conditional Access</span>
+              </div>
+          </div>
+          <div class="proj-arrow">↗</div>
+        </div>
+
+        <!-- 02 -->
+        <div class="proj-card tilt-card reveal" data-category="ml">
+          <div class="proj-num">// 02</div>
+          <h3 class="proj-title">Predictive payment ML Model</h3>
+          <div class="proj-meta">
+            <div class="proj-meta-item"><span class="proj-meta-key">Accuracy</span><span class="proj-meta-val">92%</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">Impact</span><span class="proj-meta-val"> 47 day payment delay</span></div>
+          </div>
+          <p class="proj-desc">Built and deployed a gradient-boosting classifier in Azure ML that predicted customer churn at 87% accuracy. Integrated with CRM via REST API for proactive retention workflows, reducing churn by 22% in Q1 post-deployment. MLflow used for experiment tracking and model versioning.</p>
+          <div class="proj-tags">
+            <span class="proj-tag">Python</span>
+            <span class="proj-tag">Azure ML</span>
+            <span class="proj-tag">scikit-learn</span>
+            <span class="proj-tag">MLflow</span>
+            <span class="proj-tag">REST API</span>
+          </div>
+          <div class="proj-arrow">↗</div>
+        </div>
+
+        <!-- 03 -->
+        <div class="proj-card tilt-card reveal" data-category="data">
+          <div class="proj-num">//Process Improvements & Analytics</div>
+          <h3 class="proj-title">Real-Time Safety Dashboard</h3>
+          <div class="proj-meta">
+            <div class="proj-meta-item"><span class="proj-meta-key">Volume</span><span class="proj-meta-val"> >300</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">TRIR</span><span class="proj-meta-val">0</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">Recordable Free</span><span class="proj-meta-val">last 5 quarters</span></div>
+          </div>
+          <p class="proj-desc">End-to-end pipeline ingesting daily Safety events presented in a Power BI dashboard. Reduced incidents by 50% and provieded real-time visibility into safety metrics. The dashbords consolidateed multiple datasources: man hours worked, incidents and site inspections</p>
+          <div class="proj-tags">
+            <span class="proj-tag">SQL Server</span>
+            <span class="proj-tag">Power BI</span>
+            <span class="proj-tag">Forms</span>
+            <span class="proj-tag">Azure</span>
+            <span class="proj-tag">PowerAutomate</span>
+          </div>
+          <div class="proj-arrow">↗</div>
+        </div>
+
+        <!-- 03-2 -->
+        <div class="proj-card tilt-card reveal" data-category="data">
+          <div class="proj-num">//Process Improvements & Analytics</div>
+          <h3 class="proj-title">Real-Time Projects Dashboard</h3>
+          <div class="proj-meta">
+            <div class="proj-meta-item"><span class="proj-meta-key">Volume</span><span class="proj-meta-val"> >700 employees</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">Locate</span><span class="proj-meta-val">seconds</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">Time Savings</span><span class="proj-meta-val">85%</span></div>
+          </div>
+          <p class="proj-desc">-HR and Safety teams needed to track project progress from creation to completion. It provided a centralized view of project status, timelines, and resource allocation. The current process to track employees to job sites was inefficient and error-prone due to the lack of a unified tracking system. By using a centralized dashboard, time to locate was reduced by 85%</p>
+          <div class="proj-tags">
+            <span class="proj-tag">SQL Server</span>
+            <span class="proj-tag">Power BI</span>
+            <span class="proj-tag">Forms</span>
+            <span class="proj-tag">Azure</span>
+            <span class="proj-tag">PowerAutomate</span>
+          </div>
+          <div class="proj-arrow">↗</div>
+        </div>
+
+        <!-- 04 -->
+        <div class="proj-card tilt-card reveal" data-category="ma cloud">
+          <div class="proj-num">// 04</div>
+          <h3 class="proj-title">M&amp;A IT Integration — 4 Company acquisition</h3>
+          <div class="proj-meta">
+            <div class="proj-meta-item"><span class="proj-meta-key">Timeline</span><span class="proj-meta-val">180 days</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">Savings</span><span class="proj-meta-val">$1.4M</span></div>
+          </div>
+          <p class="proj-desc">Led the IT integration for a quad-company acquisition: unified Active Directory, unified email systems, unified Dynamics ERP System, consolidated license stacks, redesigned network topology, and onboarded 1,585 new employees with zero service disruption. The hybrid approach allowed for seamless integration while maintaining business continuity with the datacenter and cloud environments. Developed a specialized Bid Management Platform, integrated the billing system for scaffolding with the ERP for seamless data synchronization and developed specialized Power Apps.</p>
+          <div class="proj-tags">
+            <span class="proj-tag">Active Directory</span>
+            <span class="proj-tag">Dynamics SL ERP</span>
+            <span class="proj-tag">Financials Automation</span>
+            <span class="proj-tag">PowerShell</span>
+            <span class="proj-tag">Azure</span>
+            <span class="proj-tag">Budgeting</span>
+            <span class="proj-tag">Office 365</span>
+            <span class="proj-tag">Power Apps</span>
+            <span class="proj-tag">ProofPoint</span>
+            <span class="proj-tag">VMware</span>
+            <span class="proj-tag">Web Development</span>
+          </div>
+          <div class="proj-arrow">↗</div>
+        </div>
+
+        <div class="proj-card tilt-card reveal" data-category="ma cloud">
+          <div class="proj-num">// 04</div>
+          <h3 class="proj-title">M&amp;A IT Integration — 3-Company acquisition</h3>
+          <div class="proj-meta">
+            <div class="proj-meta-item"><span class="proj-meta-key">Timeline</span><span class="proj-meta-val">90 days</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">Savings</span><span class="proj-meta-val">$.75M</span></div>
+          </div>
+          <p class="proj-desc">Led the IT integration for a three private equity acquisitions: unified Active Directory, unified email systems, unified Dynamics ERP System, consolidated license stacks, redesigned network topology, and onboarded 450 new employees with zero service disruption. Developed a specialized Bid Management Platform, saving the company an additional $85k annually.</p>
+          <div class="proj-tags">
+            <span class="proj-tag">Active Directory</span>
+            <span class="proj-tag">Viewpoint ERP</span>
+            <span class="proj-tag">PowerShell</span>
+            <span class="proj-tag">Azure</span>
+            <span class="proj-tag">Budgeting</span>
+            <span class="proj-tag">Office 365</span>
+            <span class="proj-tag">Power Apps</span>
+            <span class="proj-tag">Power Automate</span>
+            <span class="proj-tag">Web Development</span>
+          </div>
+          <div class="proj-arrow">↗</div>
+        </div>
+
+        <!-- 05 -->
+        <div class="proj-card tilt-card reveal" data-category="security">
+          <div class="proj-num">// High Impact Value</div>
+          <h3 class="proj-title">Zero-Trust Security Architecture</h3>
+          <div class="proj-meta">
+            <div class="proj-meta-item"><span class="proj-meta-key">Framework</span><span class="proj-meta-val">NIST / Proprietary</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">Result</span><span class="proj-meta-val">FTC Compliance</span></div>
+          </div>
+          <p class="proj-desc">Designed and implemented a full zero-trust architecture for a Oil & Gas company: SCADA & Automation networks were segmented, identity-centric access policies and applications, hardened hardware, and Sentinel SIEM integration. Achieved compliance and reduced attack surface by 68% per post-assessment report. The implementation resulted in a more secure and resilient infrastructure.</p>
+          <div class="proj-tags">
+            <span class="proj-tag">Zero Trust</span>
+            <span class="proj-tag">Insider Threat</span>
+            <span class="proj-tag">Governance</span>
+            <span class="proj-tag">NIST Framework</span>
+            <span class="proj-tag">Least Privilege</span>
+          </div>
+          <div class="proj-arrow">↗</div>
+        </div>
+
+        <!-- 06 -->
+        <div class="proj-card tilt-card reveal" data-category="ml">
+          <div class="proj-num">// 06</div>
+          <h3 class="proj-title">Customer Churn Prediction EDA</h3>
+          <div class="proj-meta">
+            <div class="proj-meta-item"><span class="proj-meta-key">Records Processed</span><span class="proj-meta-val">10K+</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">Time Saved</span><span class="proj-meta-val">180 hrs/yr</span></div>
+          </div>
+          <p class="proj-desc">Probelm: Customers spending trends show significant variation that was trending down and needed to understand where to improve offerings. To answer this questions, Built Google AI Studio Project using Classifiers: ADABoost,GradientBoost,RandomForest and Bagging.There was an extensive EDA performed to identify key drivers of churn, Feature Engineering along with building a predictive model.The model produced a 95% recall score on unseen data</p>
+          <div class="proj-tags">
+            <span class="proj-tag">Python</span>
+            <span class="proj-tag">MatPlotLib</span>
+            <span class="proj-tag">Google AI Studio</span>
+            <span class="proj-tag">Classifiers</span>
+            </div>
+          <div class="proj-arrow">↗</div>
+        </div>
+
+        <!-- 07 -->
+        <div class="proj-card tilt-card reveal" data-category="pa">
+          <div class="proj-num">// Power Platform</div>
+          <h3 class="proj-title">Power Platform Implementation "Sales Bid Log"</h3>
+          <div class="proj-meta">
+            <div class="proj-meta-item"><span class="proj-meta-key">Records Processed</span><span class="proj-meta-val">8K+</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">Savings</span><span class="proj-meta-val">$84K annually</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">Costs</span><span class="proj-meta-val">$0</span></div>
+          </div>
+          <p class="proj-desc">Probelm: there was a need to streamline the sales bidding process and improve visibility into bid activities.One key requirement was they did not need a full CRM and were concerned about futurecosts. Implemented a Power Platform solution to track and manage sales bids, resulting in improved efficiency and better decision-making. The solution leveraged their existing investments in Office 365 and there were no additional licensing costs.</p>
+          <div class="proj-tags">
+            <span class="proj-tag">Power Platform</span>
+            <span class="proj-tag">Power Apps</span>
+            <span class="proj-tag">Power Automate</span>
+            <span class="proj-tag">MS Teams</span>
+            <span class="proj-tag">SharePoint</span>
+            <span class="proj-tag">Security</span>
+            </div>
+          <div class="proj-arrow">↗</div>
+        </div>
+
+        <div class="proj-card tilt-card reveal" data-category="pa">
+          <div class="proj-num">// Power Platform</div>
+          <h3 class="proj-title">Power Platform Implementation "Employee Onboarding Tracking"</h3>
+          <div class="proj-meta">
+            <div class="proj-meta-item"><span class="proj-meta-key">Realtime</span><span class="proj-meta-val">Yes</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">Time Saved</span><span class="proj-meta-val">320 hrs/yr</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">Savings</span><span class="proj-meta-val">$120K annually</span></div>
+            <div class="proj-meta-item"><span class="proj-meta-key">Costs</span><span class="proj-meta-val">$0</span></div>
+
+          </div>
+          <p class="proj-desc">Probelm: Customers spending trends show significant variation that was trending down and needed to understand where to improve offerings. To answer this questions, Built Google AI Studio Project using Classifiers: ADABoost,GradientBoost,RandomForest and Bagging.There was an extensive EDA performed to identify key drivers of churn, Feature Engineering along with building a predictive model.The model produced a 95% recall score on unseen data</p>
+          <div class="proj-tags">
+            <span class="proj-tag">Python</span>
+            <span class="proj-tag">MatPlotLib</span>
+            <span class="proj-tag">Google AI Studio</span>
+            <span class="proj-tag">Classifiers</span>
+            </div>
+          <div class="proj-arrow">↗</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="footer-brand">© <span id="footer-year"></span> <strong>RAYMOND TUCKER</strong> · Naudical Portfolio. All rights reserved.</div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="footer-social">
+      <a href="https://linkedin.com/in/raymond-tucker" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </footer>
+
+  <script src="js/core.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/pages/projects.js"></script>
+</body>
+</html>

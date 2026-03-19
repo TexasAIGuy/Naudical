@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills & Certifications — Raymond Tucker</title>
+  <meta name="description" content="Raymond Tucker's technical skills, tools, and professional certifications." />
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/pages/skills.css" />
+</head>
+<body>
+
+  <div id="progress-bar"></div>
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ── NAV ── -->
+  <header id="topNav">
+    <div class="nav-shell">
+      <a href="index.html" class="nav-brand">RT <span class="brand-sub">NAUDICAL</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="nav-status"><span class="status-dot"></span> Available</div>
+        <a href="contact.html" class="nav-cta">Let's Connect</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ── PAGE HERO ── -->
+  <div style="position:relative; overflow:hidden; border-bottom:1px solid var(--border);">
+    <div class="grid-bg" style="opacity:0.6;"></div>
+    <div class="page-hero">
+      <span class="page-hero-eyebrow">// Technical Stack</span>
+      <h1 class="page-hero-title">SKILLS &amp;<br><span class="outline">EXPERTISE</span></h1>
+      <p class="page-hero-desc">A deep technical foundation across cloud platforms, data engineering, machine learning, and security — validated by industry certifications.</p>
+    </div>
+  </div>
+
+  <!-- ── TABBED SKILLS ── -->
+  <section class="section" style="border-bottom:1px solid var(--border);">
+    <div class="section-wrap">
+      <span class="s-label reveal">Proficiency by Domain</span>
+      <h2 class="s-title reveal">Technical Skills</h2>
+
+      <div class="skill-tabs-bar reveal" id="skillTabsBar">
+        <button class="skill-tab active" data-tab="t-cloud">Cloud Platforms</button>
+        <button class="skill-tab" data-tab="t-data">Data &amp; Analytics</button>
+        <button class="skill-tab" data-tab="t-ml">Machine Learning</button>
+        <button class="skill-tab" data-tab="t-sec">Security</button>
+        <button class="skill-tab" data-tab="t-dev">Dev &amp; Automation</button>
+      </div>
+
+      <!-- CLOUD -->
+      <div class="skill-panel active" id="t-cloud">
+        <div class="skill-panel-grid">
+          <div class="skill-card"><div class="skill-card-name">Microsoft Azure</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="95"></div></div><div class="skill-card-level">Expert · 10+ yrs</div></div>
+          <div class="skill-card"><div class="skill-card-name">Microsoft 365</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="97"></div></div><div class="skill-card-level">Expert · 10+ yrs</div></div>
+          <div class="skill-card"><div class="skill-card-name">Azure AD / Entra ID</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="93"></div></div><div class="skill-card-level">Expert</div></div>
+          <div class="skill-card"><div class="skill-card-name">Power Apps</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="78"></div></div><div class="skill-card-level">Advanced</div></div>
+          <div class="skill-card"><div class="skill-card-name">Intune / MDM</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="90"></div></div><div class="skill-card-level">Expert</div></div>
+          <div class="skill-card"><div class="skill-card-name">Private Cloud</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="82"></div></div><div class="skill-card-level">Advanced</div></div>
+        </div>
+      </div>
+
+      <!-- DATA -->
+      <div class="skill-panel" id="t-data">
+        <div class="skill-panel-grid">
+          <div class="skill-card"><div class="skill-card-name">SQL</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="95"></div></div><div class="skill-card-level">Expert · 12+ yrs</div></div>
+          <div class="skill-card"><div class="skill-card-name">MongoDB</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="92"></div></div><div class="skill-card-level">Expert</div></div>
+          <div class="skill-card"><div class="skill-card-name">PostgreSQL</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="85"></div></div><div class="skill-card-level">Advanced</div></div>
+          <div class="skill-card"><div class="skill-card-name">Python / Pandas / NumPy</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="88"></div></div><div class="skill-card-level">Advanced</div></div>
+          <div class="skill-card"><div class="skill-card-name">Power BI</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="76"></div></div><div class="skill-card-level">Proficient</div></div>
+         </div>
+      </div>
+
+      <!-- ML -->
+      <div class="skill-panel" id="t-ml">
+        <div class="skill-panel-grid">
+          <div class="skill-card"><div class="skill-card-name">scikit-learn</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="85"></div></div><div class="skill-card-level">Advanced</div></div>
+          <div class="skill-card"><div class="skill-card-name">Azure ML Studio</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="88"></div></div><div class="skill-card-level">Advanced</div></div>
+          <div class="skill-card"><div class="skill-card-name">TensorFlow / Keras</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="72"></div></div><div class="skill-card-level">Proficient</div></div>
+          <div class="skill-card"><div class="skill-card-name">Statistics</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="82"></div></div><div class="skill-card-level">Advanced</div></div>
+          <div class="skill-card"><div class="skill-card-name">LLMs / RAG Pipelines</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="80"></div></div><div class="skill-card-level">Advanced</div></div>
+          <div class="skill-card"><div class="skill-card-name">Feature Engineering</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="86"></div></div><div class="skill-card-level">Advanced</div></div>
+        </div>
+      </div>
+
+      <!-- SECURITY -->
+      <div class="skill-panel" id="t-sec">
+        <div class="skill-panel-grid">
+          <div class="skill-card"><div class="skill-card-name">Zero Trust Design</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="92"></div></div><div class="skill-card-level">Expert</div></div>
+          <div class="skill-card"><div class="skill-card-name">Least Privilege Access</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="90"></div></div><div class="skill-card-level">Expert</div></div>
+          <div class="skill-card"><div class="skill-card-name">Cybersecurity Training</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="84"></div></div><div class="skill-card-level">Advanced</div></div>
+          <div class="skill-card"><div class="skill-card-name">NIST CSF</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="88"></div></div><div class="skill-card-level">Advanced</div></div>
+          <div class="skill-card"><div class="skill-card-name">Privacy Compliance</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="86"></div></div><div class="skill-card-level">Advanced</div></div>
+          <div class="skill-card"><div class="skill-card-name">Vulnerability Management</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="85"></div></div><div class="skill-card-level">Advanced</div></div>
+        </div>
+      </div>
+
+      <!-- DEV -->
+      <div class="skill-panel" id="t-dev">
+        <div class="skill-panel-grid">
+          <div class="skill-card"><div class="skill-card-name">Python</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="90"></div></div><div class="skill-card-level">Expert</div></div>
+          <div class="skill-card"><div class="skill-card-name">PowerShell</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="94"></div></div><div class="skill-card-level">Expert · 10+ yrs</div></div>
+          <div class="skill-card"><div class="skill-card-name">Git / GitHub Actions</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="85"></div></div><div class="skill-card-level">Advanced</div></div>
+          <div class="skill-card"><div class="skill-card-name">Node.js</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="80"></div></div><div class="skill-card-level">Advanced</div></div>
+          <div class="skill-card"><div class="skill-card-name">React</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="78"></div></div><div class="skill-card-level">Proficient</div></div>
+          <div class="skill-card"><div class="skill-card-name">REST APIs</div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="87"></div></div><div class="skill-card-level">Advanced</div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── TOOLS ── -->
+  <section class="section" style="background:var(--bg2); border-bottom:1px solid var(--border);">
+    <div class="section-wrap">
+      <span class="s-label reveal">Tools I Use</span>
+      <h2 class="s-title reveal">Technology Stack</h2>
+      <div class="tools-cloud stagger reveal">
+        <span class="tool-tag featured">Microsoft Azure</span>
+        <span class="tool-tag featured">Microsoft 365</span>
+        <span class="tool-tag featured">Python</span>
+        <span class="tool-tag featured">SQL</span>
+        <span class="tool-tag featured">Power BI</span>
+        <span class="tool-tag featured">Power Apps</span>
+        <span class="tool-tag featured">JavaScript</span>
+        <span class="tool-tag featured">React</span>
+        <span class="tool-tag">Power BI</span>
+        <span class="tool-tag">Azure Synapse</span>
+        <span class="tool-tag">Azure ML</span>
+        <span class="tool-tag">Azure AD / Entra</span>
+        <span class="tool-tag">Intune</span>
+        <span class="tool-tag">scikit-learn</span>
+        <span class="tool-tag">MLflow</span>
+        <span class="tool-tag">AWS</span>
+        <span class="tool-tag">GitHub Actions</span>
+        <span class="tool-tag">SharePoint</span>
+        <span class="tool-tag">Teams</span>
+        <span class="tool-tag">Exchange Online</span>
+        <span class="tool-tag">TensorFlow</span>
+        <span class="tool-tag">Pandas</span>
+        <span class="tool-tag">NumPy</span>
+        <span class="tool-tag">Git</span>
+        <span class="tool-tag">VS Code</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CERTIFICATIONS ── -->
+  <section class="section" style="border-bottom:1px solid var(--border);">
+    <div class="section-wrap">
+      <span class="s-label reveal">Accomplishments</span>
+      <h2 class="s-title reveal">Credentials</h2>
+      <p class="s-sub reveal">Validated expertise across cloud, security, and data platforms.</p>
+      <div class="certs-grid stagger reveal">
+        <div class="cert-card"><div class="cert-icon">🔷</div><div class="cert-name">Azure Solutions Architect</div><div class="cert-issuer">Microsoft</div></div>
+        <div class="cert-card"><div class="cert-icon">🔷</div><div class="cert-name">Azure Security Engineer</div><div class="cert-issuer">Microsoft</div></div>
+        <div class="cert-card"><div class="cert-icon">🟡</div><div class="cert-name">AWS Solutions Associate</div><div class="cert-issuer">Amazon</div></div>
+        <div class="cert-card"><div class="cert-icon">📊</div><div class="cert-name">Power BI Data Analyst</div><div class="cert-issuer">Microsoft</div></div>
+        <div class="cert-card"><div class="cert-icon">🛡️</div><div class="cert-name">AI for Business Applications</div><div class="cert-issuer">University of Texas</div></div>
+        <div class="cert-card"><div class="cert-icon">🐍</div><div class="cert-name">Python for Data Science &amp; AI</div><div class="cert-issuer">IBM / Coursera</div></div>
+        <div class="cert-card"><div class="cert-icon">☁️</div><div class="cert-name">M365 Expert</div><div class="cert-issuer">Microsoft</div></div>
+        <div class="cert-card"><div class="cert-icon">🤖</div><div class="cert-name">Azure AI Fundamentals</div><div class="cert-issuer">Microsoft</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">----
+    <div class="footer-brand">© <span id="footer-year"></span> <strong>RAYMOND TUCKER</strong> · Naudical Portfolio. All rights reserved.</div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="footer-social">
+      <a href="https://linkedin.com/in/raymond-tucker" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </footer>
+
+  <script src="js/core.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/pages/skills.js"></script>
+</body>
+</html>

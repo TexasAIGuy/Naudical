@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Raymond Tucker</title>
+  <meta name="description" content="Learn about Raymond Tucker's background, career, and approach to IT leadership." />
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/pages/about.css" />
+</head>
+<body>
+
+  <div id="progress-bar"></div>
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ── NAV ── -->
+  <header id="topNav">
+    <div class="nav-shell">
+      <a href="index.html" class="nav-brand">RT <span class="brand-sub">NAUDICAL</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="nav-status"><span class="status-dot"></span> Available</div>
+        <a href="contact.html" class="nav-cta">Let's Connect</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ── PAGE HERO ── -->
+  <div style="position:relative; overflow:hidden; border-bottom:1px solid var(--border);">
+    <div class="grid-bg" style="opacity:0.6;"></div>
+    <div class="page-hero">
+      <span class="page-hero-eyebrow">// About Me</span>
+      <h1 class="page-hero-title">RAYMOND<br><span class="outline">TUCKER</span></h1>
+      <p class="page-hero-desc">Strategic IT leader with 27+ years turning complex challenges into clean, scalable, business-aligned solutions. Key Industries: Aerospace, Defense, Banking & Finance, Oil & Gas, Industrial Maintenance & Construction and Transportation.</p>
+    </div>
+  </div>
+
+  <!-- ── BIO ── -->
+  <section class="section" style="border-bottom:1px solid var(--border);">
+    <div class="section-wrap">
+      <div class="bio-layout">
+        <div class="bio-text reveal">
+          <p>I'm a results-driven IT leader and cloud architect based in the Houston, Texas area. Over the years I've led enterprise-scale transformations across cloud infrastructure, data analytics, cybersecurity, Real-time Applications and machine learning — always with an eye on measurable business outcomes.</p>
+          <p>My work centers around the intersection of deep technical execution and strategic leadership. I'm equally comfortable designing & building custom solutions that drive real business value. I believe <strong>great solutions align with business goals!</strong></p>
+          <p>My consulting practice, <strong>Naudical</strong>, focuses on SMB & mid-market companies navigating complex transitions: cloud migrations, post-merger integrations, and first-time AI/ML deployments. I bring structure and clarity to situations that can otherwise spiral into expensive delays.</p>
+          <p>Outside work I'm passionate about continuous learning — I'm currently wrapping up a full stack development course from <strong>CodeAcademy</strong>. The journey is as rewarding as the destination.</p>
+          <div class="bio-quick-facts">
+            <div class="bio-fact"><span class="bio-fact-key">Location</span> Houston, Texas</div>
+            <div class="bio-fact"><span class="bio-fact-key">Focus</span> Azure · M365 · Python · Data Science · Full Stack Development</div>
+            <div class="bio-fact"><span class="bio-fact-key">Consulting</span> Naudical</div>
+            <div class="bio-fact"><span class="bio-fact-key">Status</span> Available</div>
+          </div>
+        </div>
+        <div class="bio-photo-wrap reveal-right">
+          <!--
+            Replace the div below with your real photo:
+            <img src="img/selfie.png" alt="Raymond Tucker" />
+          -->
+          <div class="bio-photo-placeholder">
+            <span class="big-init">RT</span>
+            <!--<span class="ph-hint">[ img/selfie.png ]</span>-->
+          </div>
+        </div>
+      </div>
+
+      <!-- Resume strip --Removed for now, can add back in later if needed
+      <div class="resume-strip reveal">
+        <div class="resume-strip-text">
+          <h3>Download Resume</h3>
+          <p>PDF · Last updated 2025</p>
+        </div>
+        <a href="img/raymond-tucker-resume.pdf" download class="btn-primary">Download CV ↓</a>
+      </div>
+    </div>
+  </section>-->
+
+  <!-- ── EXPERIENCE ── -->
+  <section class="section" style="background:var(--bg2); border-bottom:1px solid var(--border);">
+    <div class="section-wrap">
+      <span class="s-label reveal">Career</span>
+      <h2 class="s-title reveal">Experience</h2>
+      <p class="s-sub reveal">A track record of delivering at enterprise scale across industries.</p>
+
+      <div class="exp-layout reveal">
+        <div class="exp-nav" id="expNav">
+          <button class="exp-nav-btn active" data-exp="e1">Naudical</button>
+          <button class="exp-nav-btn" data-exp="e2">NASA: Johnson Space Center</button>
+          <button class="exp-nav-btn" data-exp="e6">HMT Inc.</button>
+          <button class="exp-nav-btn" data-exp="e3">Williams Companies</button>
+          <button class="exp-nav-btn" data-exp="e4">Apache Industrial</button>
+          <button class="exp-nav-btn" data-exp="e5">Lockheed Martin</button>
+          <button class="exp-nav-btn" data-exp="e7">CMS Oil & Gas</button>
+          <button class="exp-nav-btn" data-exp="e8">Chase Bank</button>
+        </div>
+        <div class="exp-panels">
+
+          <div class="exp-panel active" id="e1">
+            <div class="exp-period">Current Engagement</div>
+            <div class="exp-role">Director of IT &amp; Cloud Strategy</div>
+            <!--<div class="exp-company">Naudical / Independent Consulting</div>-->
+            <p class="exp-desc">Leading enterprise cloud transformations, ML proof-of-concepts, and M&amp;A IT integrations for the Office 365/Azure environment. Architecting secure Azure environments and delivering analytics platforms that drive executive decision-making.</p>
+            <ul class="exp-wins">
+              <li>Architected the Office 365/Azure environments</li>
+              <li>Led 3-company M&amp;A IT integration — consolidation of all licensing costs, 23% annual license savings</li>
+              <li>Delivered ML churn model forecasting customer payments and retention</li>
+              <li>Deployed zero-trust security framework along with Cybersecurity training programs</li>
+              <li>Built real-time Onboarding workflows for new hires for HR in PowerApps </li>
+              <li>Built real-time Dashboards for Safety and Compliance and man hour tracking </li> 
+            </ul>
+          </div>
+
+          <div class="exp-panel" id="e2">
+            <div class="exp-period">Aerospace</div>
+            <div class="exp-role">Lead Migration Specialist</div>
+            <div class="exp-company">NASA - Johnson Space Center, Clearlake, TX</div>
+            <p class="exp-desc">Cross-functional team of engineers across network, Mainframe, and security disciplines. The Project involved was a <strong>1,300 -seat</strong> migration to the Windows platform and complete infrastructure modernization for the complex. Automation enabled rapid deployment through for the infrastructure, data migration and inventory assets decommissioning.</p>
+            <ul class="exp-wins">
+              <li>Led migration for 1,300+ seat enterprise — 99.98% uptime throughout</li>
+              <li>Reduced migration costs 34% through automation</li>
+              <li>Built and maintained incident response playbooks across all business units</li>
+              <li>Migrated data from Apple legacy systems over to Windows/Novell networks</li>
+            </ul>
+          </div>
+
+          <div class="exp-panel" id="e3">
+            <div class="exp-period">Oil & Gas | Transportation </div>
+            <div class="exp-role">Senior SCADA IV Analyst | Cloud Architect | Pipeline Cybersecurity</div>
+            <div class="exp-company">Houston, TX</div>
+            <p class="exp-desc">Williams operated three independent intersate pipelines transporting 30% of natural gas in the US. Their SCADA sytem was an integral part of all their operations and service delivery to clients. It was imperative that it be modernized to continue supporting real-time flow monitoring and control. The project scope included the Gas Control Facility in Houston, TX and an offsite disaster recovery site. Additionally, there were significant time contraints; the business case only allowed for a 6 month window to complete. </p>
+            <ul class="exp-wins">
+              <li>Problem Statement: Gas Control had experienced significant challenges and fines with their legacy SCADA system</li>
+              <li>Solution: Upgraded all servers, storage and network to a modernized hardware platform in both locations</li>
+              <li>Outcome: Improved system reliability and compliance, resulting in reduced operational risks of failures by 27%</li>
+              <li>Metrics: authored SCADA system documentation and training materials and application metrics dashboards</li>
+              <li>Security: SCADA system was hardened against cyber threats internally and externally</li>
+            </ul>
+          </div>
+
+          <div class="exp-panel" id="e4">
+            <div class="exp-period">Industrial Services | Soft Crafts</div>
+            <div class="exp-role">Director of IT | Cloud Architect</div>
+            <div class="exp-company">Houston, TX</div>
+            <p class="exp-desc">Apache Industrial, a industrial specialty services company, growth exploded in an 8 year period with four acquisitions and value of over $1B and over 7,000 employees. The project scope included a full network infrastructure overhaul, modernizing their IT systems and integrating four acquisitions. The solution involved a hybrid cloud approach and cloud-native development of analytics platforms, Power Apps | Power BI platform.</p>
+            <ul class="exp-wins">
+              <li>Problem Statement: Apache Industrial faced challenges with their legacy IT systems, including outdated infrastructure and fragmented data management</li>
+              <li>Solution: Implemented a comprehensive cloud strategy, modernizing their IT systems and integrating four acquisitions</li>
+              <li>Outcome: Improved operational efficiency and data governance, resulting in reduced costs and enhanced decision-making capabilities</li>
+              <li>Metrics: Developed internal monitoring dashboards adopted across all IT teams</li>
+              <li>Security: Enhanced cybersecurity measures to protect against evolving threats</li>
+            </ul>
+          </div>
+
+          <div class="exp-panel" id="e5">
+            <div class="exp-period">Aerospace | Defense</div> 
+            <div class="exp-role">Migration Specialist</div>
+            <div class="exp-company">Clear Lake, TX</div>
+            <p class="exp-desc">Lockheed Martin, a leading aerospace and defense company, required a comprehensive migration strategy to modernize their IT infrastructure</p>
+            <ul class="exp-wins">
+              <li>Planned and executed a comprehensive migration strategy from Unix to Windows</li>
+              <li>Automated the deployment process, reducing manual effort by 50%</li>
+              <li>Reduced helpdesk ticket volume 28% through self-service knowledge base</li>
+            </ul>
+          </div>
+
+          <div class="exp-panel" id="e6">
+            <div class="exp-period">Industrial Services | Soft Crafts</div> 
+            <div class="exp-role">Director of IT | International Operations</div>
+            <div class="exp-company">The Woodlands, TX</div>
+            <p class="exp-desc">HMT engineered, built and maintained industrial storage tanks to the energy sector Globally. They were growing rapidly through acquisitions and needed to integrate their IT systems for global operations.The project consisted of rebuilding their datacenter, replacing the network and integrating the newly acquired companies</p>
+            <ul class="exp-wins">
+              <li>Managed Active Directory and group policy for 600+ user organisation</li>
+              <li>Built internal monitoring dashboards adopted across all IT teams</li>
+              <li>Reduced helpdesk ticket volume 28% through self-service knowledge base</li>
+              <li>Introduced scripting practices that became the team's standard workflow</li>
+            </ul>
+          </div>
+
+          <div class="exp-panel" id="e7">
+            <div class="exp-period">Oil and Gas | Exploration</div> 
+            <div class="exp-role">Sr Migration Specialist</div>
+            <div class="exp-company">Houston, TX</div>
+            <p class="exp-desc">CMS oil and gas, operated an extensive exploration and production operations across multiple regions.They were using legacy systems that required modernization to support multiple divisions: exploration, production, and trading.</p>
+            <ul class="exp-wins">
+              <li>Planned and executed a comprehensive migration strategy from Novell to Windows</li>
+              <li>Automated the deployment process of computers and applications "Zero Touch"</li>
+              <li>Planned and deployed Blackberry Enterprise Server and devices for legal and trading operations</li>
+              <li>Introduced scripting practices that became the team's standard workflow</li>
+            </ul>
+          </div>
+
+          <div class="exp-panel" id="e8">
+            <div class="exp-period">Banking | Finance</div> 
+            <div class="exp-role">Sr Migration Specialist</div>
+            <div class="exp-company">Houston, TX</div>
+            <p class="exp-desc">Chase Bank, a leading financial institution, required a comprehensive migration to modernize their IT infrastructure for downtown Houston and banking operations.</p>
+            <ul class="exp-wins">
+              <li>Planned and executed a comprehensive migration to new end user environments</li>
+              <li>Automated the deployment process of computers and applications "Zero Touch"</li>
+              <li>Supported the transition of users to new systems and provided training</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="footer-brand">© <span id="footer-year"></span> <strong>RAYMOND TUCKER</strong> · Naudical Portfolio. All rights reserved.</div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="footer-social">
+      <a href="https://linkedin.com/in/raymond-tucker" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </footer>
+
+  <script src="js/core.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/pages/about.js"></script>
+</body>
+</html>

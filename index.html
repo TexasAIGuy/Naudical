@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raymond Tucker — IT Leader & Cloud Architect</title>
+  <meta name="description" content="Raymond Tucker — Strategic IT leader specialising in cloud architecture, machine learning, and M&A IT integration." />
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/pages/home.css" />
+</head>
+<body>
+
+  <div id="progress-bar"></div>
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ── NAV ── -->
+  <header id="topNav">
+    <div class="nav-shell">
+      <a href="index.html" class="nav-brand">RT <span class="brand-sub">NAUDICAL</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="nav-status"><span class="status-dot"></span> Available |</div> 
+        <a href="contact.html" class="nav-cta">Let's Connect</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="grid-bg"></div>
+    <div class="hero-deco">RT</div>
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="hero-eyebrow">// Full Stack Dev · Cloud Architect · ML Engineer · M&amp;A IT Integrator</span>
+        <h1 class="hero-title">RAYMOND<br><span class="outline">TUCKER</span></h1>
+        <div class="hero-typewriter">
+          <span class="prefix">role =</span>
+          <span id="typewriter-text"></span>
+          <span class="cursor-blink"></span>
+        </div>
+        <p class="hero-desc">
+          Driving innovation at the intersection of cloud infrastructure, data analytics,
+          and machine learning — turning complex technical challenges into measurable
+          business outcomes across cloud, security, and intelligent systems.
+        </p>
+        <div class="hero-btns">
+          <a href="projects.html" class="btn-primary">View Projects</a>
+          <a href="contact.html" class="btn-outline">Book a Consult</a>
+        </div>
+        <ul class="hero-highlights">
+          <li>Office M365 Architecture</li>
+          <li>Microsoft Azure Cloud</li>
+          <li>Power Platform</li>
+          <li>SQL, PostgreSQL, MongoDB</li>
+          <li>Python, JavaScript</li>
+          <li>Node.js, React</li>
+        </ul>
+      </div>
+      <div class="hero-photo-col">
+        <div class="photo-wrap">
+
+            <!-- ── Profile Photo ── -->
+            <img src="img/selfie.png" alt="Raymond Tucker" />
+
+        <!--  <div class="photo-placeholder">
+            <span class="big-init">RT</span>
+            <span class="ph-hint">[ img/selfie.png ]</span>
+          </div>
+          -->
+          <div class="photo-name-tag">RAYMOND<br>TUCKER</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TICKER ── -->
+  <div class="ticker-band" aria-hidden="true">
+    <div class="ticker-track">
+      <span class="ticker-item">CLOUD ARCHITECTURE <span class="ticker-sep">✦</span></span>
+      <span class="ticker-item">OFFICE 365 MIGRATIONS <span class="ticker-sep">✦</span></span>
+      <span class="ticker-item">MACHINE LEARNING <span class="ticker-sep">✦</span></span>
+      <!--<span class="ticker-item">CYBERSECURITY <span class="ticker-sep">✦</span></span> -->
+      <span class="ticker-item">M&amp;A INTEGRATION <span class="ticker-sep">✦</span></span>
+      <span class="ticker-item">PYTHON · JavaScript · Node.js · React <span class="ticker-sep">✦</span></span>
+      <span class="ticker-item">PostgreSQL · MangoDB · Sequelize <span class="ticker-sep">✦</span></span>
+      <span class="ticker-item">ZERO TRUST SECURITY <span class="ticker-sep">✦</span></span>
+      <!-- duplicate for seamless loop -->
+      <span class="ticker-item">AZURE CLOUD ARCHITECTURE <span class="ticker-sep">✦</span></span>
+      <span class="ticker-item">OFFICE 365 MIGRATIONS <span class="ticker-sep">✦</span></span>
+      <span class="ticker-item">MACHINE LEARNING <span class="ticker-sep">✦</span></span>
+      <span class="ticker-item">CYBERSECURITY <span class="ticker-sep">✦</span></span>
+      <span class="ticker-item">M&amp;A INTEGRATION <span class="ticker-sep">✦</span></span>
+      <span class="ticker-item">PYTHON · JavaScript · Node.js · React <span class="ticker-sep">✦</span></span>
+      <span class="ticker-item">PostgreSQL · MangoDB · Sequelize <span class="ticker-sep">✦</span></span>
+      <span class="ticker-item">ZERO TRUST SECURITY <span class="ticker-sep">✦</span></span>
+    </div>
+  </div>
+
+  <!-- ── STATS ── -->
+  <section class="section" style="padding:4rem 0; background:var(--bg2); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+    <div class="section-wrap">
+      <div class="stats-row reveal">
+        <div class="stat-cell">
+          <div class="stat-num" data-target="27" data-suffix="+">0+</div>
+          <div class="stat-lbl">Years Experience</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num" data-target="6" data-suffix="+">0+</div>
+          <div class="stat-lbl">Cloud Migrations</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num" data-target="11">0</div>
+          <div class="stat-lbl">M&amp;A Integrations</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num" data-target="99" data-suffix="%">0%</div>
+          <div class="stat-lbl">Project Targets</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section class="section" id="services">
+    <div class="section-wrap">
+      <span class="s-label reveal">What I Do</span>
+      <h2 class="s-title reveal">Core Services</h2>
+      <p class="s-sub reveal">End-to-end technical leadership across cloud, data, and intelligent automation.</p>
+
+      <div class="service-list reveal">
+
+        <div class="service-row">
+          <div class="service-header" data-acc="svc1">
+            <span class="service-num">01</span>
+            <span class="service-name">Office 365 &amp; Cloud Readiness</span>
+            <div class="service-chips"><span class="schip">Azure</span><span class="schip">M365</span></div>
+            <span class="service-toggle">+</span>
+          </div>
+          <div class="service-body" id="svc1">
+            <div class="service-body-inner">
+              <p>Assess, plan, and execute Microsoft 365 migrations with zero-downtime strategies. Security governance, conditional access, and adoption frameworks built in from day one. I align your cloud footprint with your business roadmap.</p>
+              <ul class="service-bullets">
+                <li>Zero-downtime migration planning</li>
+                <li>Conditional Access &amp; MFA rollout</li>
+                <li>Intune / Endpoint Manager deployment</li>
+                <li>SharePoint &amp; Teams governance</li>
+                <li>License optimization &amp; cost reduction</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-row">
+          <div class="service-header" data-acc="svc2">
+            <span class="service-num">02</span>
+            <span class="service-name">Analytics &amp; Reporting</span>
+            <div class="service-chips"><span class="schip">Power BI</span><span class="schip">SQL</span></div>
+            <span class="service-toggle">+</span>
+          </div>
+          <div class="service-body" id="svc2">
+            <div class="service-body-inner">
+              <p>Design clean data pipelines and interactive dashboards that give stakeholders real-time insight into operations, finance, and customer behavior — from raw SQL to polished BI reporting.</p>
+              <ul class="service-bullets">
+                <li>Azure Synapse / Data Factory pipelines</li>
+                <li>Power BI dashboard development</li>
+                <li>KPI framework design</li>
+                <li>SQL performance tuning</li>
+                <li>Self-service analytics enablement</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-row">
+          <div class="service-header" data-acc="svc3">
+            <span class="service-num">03</span>
+            <span class="service-name">Machine Learning Solutions</span>
+            <div class="service-chips"><span class="schip">Python</span><span class="schip">Azure ML</span></div>
+            <span class="service-toggle">+</span>
+          </div>
+          <div class="service-body" id="svc3">
+            <div class="service-body-inner">
+              <p>Prototype and ship predictive models and intelligent automations that reduce operational risk, improve demand forecasting, and surface opportunities hidden in your data.</p>
+              <ul class="service-bullets">
+                <li>Churn prediction &amp; customer scoring</li>
+                <li>Demand forecasting models</li>
+                <li>NLP / document intelligence</li>
+                <li>MLflow model registry &amp; deployment</li>
+                <li>LLM integration &amp; RAG pipelines</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-row">
+          <div class="service-header" data-acc="svc4">
+            <span class="service-num">04</span>
+            <span class="service-name">Cybersecurity &amp; Compliance</span>
+            <div class="service-chips"><span class="schip">Zero Trust</span><span class="schip">SOC 2</span></div>
+            <span class="service-toggle">+</span>
+          </div>
+          <div class="service-body" id="svc4">
+            <div class="service-body-inner">
+              <p>Harden your attack surface with zero-trust architecture, endpoint protection, and vulnerability assessments. Compliance alignment for SOC 2, HIPAA, and NIST frameworks.</p>
+              <ul class="service-bullets">
+                <li>Zero-trust network design</li>
+                <li>Microsoft Defender XDR deployment</li>
+                <li>SIEM / SOAR implementation</li>
+                <li>SOC 2 / NIST gap assessments</li>
+                <li>Incident response planning</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-row">
+          <div class="service-header" data-acc="svc5">
+            <span class="service-num">05</span>
+            <span class="service-name">M&amp;A IT Integration</span>
+            <div class="service-chips"><span class="schip">AD</span><span class="schip">Change Mgmt</span></div>
+            <span class="service-toggle">+</span>
+          </div>
+          <div class="service-body" id="svc5">
+            <div class="service-body-inner">
+              <p>Lead technical due diligence and seamless post-merger IT integration — AD consolidations, network topology, licensing rationalization, and culture-conscious change management.</p>
+              <ul class="service-bullets">
+                <li>Pre-deal technical due diligence</li>
+                <li>AD forest consolidation</li>
+                <li>License rationalization (SaaS stack)</li>
+                <li>Network topology unification</li>
+                <li>Day-1 readiness planning</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <div class="cta-band">
+    <div class="cta-band-inner">
+      <h2 class="reveal">Let's Build Something <em>Great</em></h2>
+      <p class="reveal">Cloud migration, ML pipeline, M&A integrations, Consulting.</p>
+      <div class="cta-btns reveal">
+        <a href="projects.html" class="btn-primary">Projects</a>
+        <a href="contact.html" class="btn-outline">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="footer-brand">© <span id="footer-year"></span> <strong>RAYMOND TUCKER</strong> · Naudical Portfolio. All rights reserved.</div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="footer-social">
+      <a href="https://linkedin.com/in/raymondtucker" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/TexasAIGuy" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </footer>
+
+  <script src="js/core.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/pages/home.js"></script>
+</body>
+</html>

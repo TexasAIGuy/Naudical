@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Raymond Tucker</title>
+  <meta name="description" content="Get in touch with Raymond Tucker for IT consulting, cloud architecture, and machine learning engagements." />
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/pages/contact.css" />
+</head>
+<body>
+
+  <div id="progress-bar"></div>
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ── NAV ── -->
+  <header id="topNav">
+    <div class="nav-shell">
+      <a href="index.html" class="nav-brand">RT <span class="brand-sub">NAUDICAL</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="nav-status"><span class="status-dot"></span> Availablev>
+        <a href="contact.html" class="nav-cta">Let's Connect</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ── PAGE HERO ── -->
+  <div style="position:relative; overflow:hidden; border-bottom:1px solid var(--border);">
+    <div class="grid-bg" style="opacity:0.6;"></div>
+    <div class="page-hero">
+      <span class="page-hero-eyebrow">// Let's Connect</span>
+      <h1 class="page-hero-title">GET IN<br><span class="outline">TOUCH</span></h1>
+      <p class="page-hero-desc">Have a project in mind? Looking for a cloud architect, ML engineer, or IT strategist? Let's talk — I respond within one business day.</p>
+    </div>
+  </div>
+
+  <!-- ── CONTACT SECTION ── -->
+  <section class="section" style="border-bottom:1px solid var(--border);">
+    <div class="section-wrap">
+      <div class="contact-layout">
+
+        <!-- ── FORM ── -->
+        <div class="reveal">
+          <span class="s-label">Send a Message</span>
+          <h2 class="s-title" style="margin-bottom:2rem;">Start the Conversation</h2>
+
+          <!-- Success state -->
+          <div class="form-success" id="formSuccess">
+            <div class="form-success-icon">✓</div>
+            <h3>Message Sent!</h3>
+            <p>Thanks for reaching out. I'll get back to you within one business day.</p>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Jane Smith" autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="jane@company.com" autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="company">Company</label>
+                <input type="text" id="company" name="company" placeholder="Acme Corp" autocomplete="organization" />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone (optional)</label>
+                <input type="tel" id="phone" name="phone" placeholder="primary phone" autocomplete="tel" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Enquiry Type *</label>
+              <select id="subject" name="subject">
+                <option value="" disabled selected>Select a subject…</option>
+                <option value="cloud">Cloud / M365 Migration</option>
+                <option value="ml">Machine Learning / AI</option>
+                <option value="data">Analytics &amp; Reporting</option>
+                <option value="security">Cybersecurity / Compliance</option>
+                <option value="ma">M&amp;A IT Integration</option>
+                <option value="other">Other / General</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell me about your project, timeline, and goals…"></textarea>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn-primary" id="submitBtn">Send Message →</button>
+              <span class="form-note">* Required fields. I'll respond within 1 business day.</span>
+            </div>
+          </form>
+        </div>
+
+        <!-- ── SIDEBAR ── -->
+        <div class="contact-sidebar reveal-right">
+
+          <div class="contact-card">
+            <div class="contact-card-label">Availability</div>
+            <div class="contact-card-value" style="margin-bottom:0.75rem;">
+              <span class="availability-badge">Open to New Work</span>
+            </div>
+            <div class="contact-card-value" style="font-size:0.82rem; color:var(--muted2);">Typical response time: &lt; 24 hours</div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-label">Email</div>
+            <div class="contact-card-value">
+              <a href="mailto:raymond@naudical.com">rtucker@naudical.com</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-label">Location</div>
+            <div class="contact-card-value" style="font-size:0.88rem; color:var(--muted2);">
+              United States<br>
+              Available for remote &amp; on-site engagements
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-label">Profiles</div>
+            <div class="social-links">
+              <a href="https://linkedin.com/in/raymond-tucker" target="_blank" rel="noopener" class="social-link">
+                LinkedIn <span class="social-link-arrow">↗</span>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="social-link">
+                GitHub <span class="social-link-arrow">↗</span>
+              </a>
+              <!--<a href="https://twitter.com" target="_blank" rel="noopener" class="social-link">
+                X / Twitter <span class="social-link-arrow">↗</span>
+              </a> -->
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-label">Best For</div>
+            <div class="contact-card-value" style="font-size:0.82rem; color:var(--muted2); line-height:1.75;">
+              Cloud &amp; M365 migrations<br>
+              ML / AI proof-of-concepts<br>
+              M&amp;A IT integration planning<br>
+              Analytics &amp; BI dashboards<br>
+              Security architecture reviews
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="footer-brand">© <span id="footer-year"></span> <strong>RAYMOND TUCKER</strong> · Naudical Portfolio. All rights reserved.</div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="footer-social">
+      <a href="https://linkedin.com/in/raymond-tucker" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </footer>
+
+  <script src="js/core.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/pages/contact.js"></script>
+</body>
+</html>
